@@ -1,0 +1,20 @@
+{
+  "name": "pykmip",
+  "package": "PyKMIP",
+  "version": "1.0.0",
+  "title": "مكتبة pykmip — مكتبة kmip للغة APL للغة APL",
+  "description": "مكتبة kmip للغة APL. كلمات عربية للغة APL تلف حزمة kmip.",
+  "entry": "pykmip_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyKMIP"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pykmip"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pykmip"
+}
